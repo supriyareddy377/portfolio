@@ -1,0 +1,73 @@
+.modern-contact {
+  min-height: 90vh;
+  background: #000;
+  color: #fff;
+  padding: 80px 0;
+}
+
+.modern-heading {
+  font-size: 40px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #ff6800, #ff3400);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.modern-subtext {
+  color: #fff;
+}
+
+.contact-box {
+  background: #000;
+  padding: 40px 20px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s ease;
+  border: 1px solid transparent;
+}
+
+.contact-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 2px;
+  background: linear-gradient(45deg, #ff6900, #ff3600);
+  -webkit-mask: 
+     linear-gradient(#fff 0 0) content-box, 
+     linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+}
+
+.contact-box:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgb(255 91 0 / 36%);
+}
+
+.box-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+  color: #ff3700;
+  transition: 0.3s ease;
+}
+
+.contact-box:hover .box-icon {
+  transform: rotate(15deg) scale(1.2);
+  color: #fff;
+}
+.contact-box:hover h5 {
+    color: #ff6b00;
+}
+
+.contact-box h5 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.contact-box p {
+  font-size: 14px;
+  color: #cbd5e1;
+}

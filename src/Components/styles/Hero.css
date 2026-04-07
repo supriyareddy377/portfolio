@@ -1,0 +1,33 @@
+.hero-section{
+    margin:90px 0;
+}
+.hero-text{
+    color:#fff;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+.hero-heading{
+    color:#ff6b00;
+    font-size: 30px;
+
+}
+.text-white{
+    color: #fff;
+}
+.circle{
+    width: 300px;
+    height: 300px;
+    border : 2px solid #ff6b00;
+    border-radius : 100%;
+    margin: 0 auto;
+    box-shadow: 0 0 15px #ff6b00;
+}
+.circle img{
+    border-radius: 100%;
+    padding: 10px;
+}
+.hero-typing-text{
+        font-size: 25px !important;
+    color: #fff;
+}

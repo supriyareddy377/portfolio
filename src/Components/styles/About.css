@@ -1,0 +1,27 @@
+.box{
+    border: 2px solid #ff6b00;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #ff6b00;
+}
+.box img{
+     border-radius: 10px;
+}
+.small-text{
+    color:#ff6b00
+}
+.list-items li{
+    list-style-type: none;
+}
+.about-section{
+    padding: 50px 0;
+}
+.join-btn1{
+    margin: 0 0px 0px 30px;
+    background: transparent;
+    border: 2px solid #ff6b00;
+}
+.buttons{
+        margin: 15px 0;
+}
+

@@ -1,0 +1,46 @@
+.bg-body-dark{
+background-color: #0d0d0d;
+padding: 20px !important;
+}
+.navbar-brand{
+        font-size: 25px !important;
+    font-weight: 700;
+    color: #ff6b00 !important;
+}
+.navbar-brand span{
+    color:#fff;
+}
+.navbar-expand-lg .navbar-nav{
+   
+        align-items: center;
+        
+}
+.navbar-expand-lg .navbar-nav .nav-link{
+        color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 0 16px !important;
+    transition: 0.3s ease;
+}
+.navbar-expand-lg .navbar-nav .nav-link:hover{
+color: #ff6b00;
+}
+.join-btn{
+    background: linear-gradient(90deg, #ff6b00, #ff3300);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+    font-size: 15px;
+
+}
+.join-btn:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #ff6b00;
+}
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+    color:#ff6b00 !important;
+}
